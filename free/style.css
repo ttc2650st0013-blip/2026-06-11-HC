@@ -1,0 +1,19 @@
+@charset "utf-8";
+
+body {
+ background-color: rgb(247, 251, 255);
+ color: rgb(0, 0, 0);
+ font-family: "BIZ UDゴシック"
+}
+
+h1 {
+ color: rgb(23, 27, 31);
+}
+
+h2 {
+ color: rgb(55, 59, 63);
+}
+
+p {
+ font-size: 20px;
+}
